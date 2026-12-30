@@ -36,7 +36,7 @@ featured: true
 hugoblox:
   ids:
 #    doi: "10.4171/ZAA/1828"
-#    arxiv: "2609.19368"
+    arxiv: "2612.46408"
 
 links:
 #  - type: custom
